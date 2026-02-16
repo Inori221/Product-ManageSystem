@@ -5,7 +5,7 @@ import java.sql.DriverManager;
 
 public class DBUtil {
 
-	private static final String URL = "jdbc:mysql://localhost:3306/productdb?useSSL=false&serverTimezone=Asia/Tokyo";
+	private static final String URL = "jdbc:mysql://localhost:3306/productdb?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=Asia/Tokyo";
 	private static final String USER = "root";
 	private static final String PASS = "Araki221";
 
