@@ -54,6 +54,13 @@ public class ProductService {
         }
     }
 
+ //　商品一覧取得
+    public List<Map<String,Object>> findAll() throws Exception{
+
+        return dao.findAll();
+
+    }
+
     // ==========================
     // 商品更新
     // ==========================
